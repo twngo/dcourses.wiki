@@ -33,6 +33,6 @@
 
 14:30 ~ 16:00 F&Q / AMA
 
-#### 報名網址
+#### [報名網址](https://twngo.kktix.cc/events/05252019) via kktix 
 #### 本次主題相關資料整理
 
